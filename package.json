@@ -99,7 +99,7 @@
     "node-fetch": "^3.3.2",
     "nyc": "^15.1.0",
     "prettier": "3.0.3",
-    "re2": "^1.20.9",
+    "re2": "~1.23.3",
     "rollup": "^2.79.1",
     "rollup-plugin-terser": "^7.0.2",
     "ts-node": "^10.9.2",

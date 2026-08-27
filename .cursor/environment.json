@@ -1,0 +1,4 @@
+{
+  "name": "ajv",
+  "install": "npm config set prefix \"$HOME/.npm-global\" && git submodule update --init --recursive && npm install"
+}
